@@ -1,0 +1,6 @@
+include README.md
+include LICENSE
+include pyproject.toml
+recursive-include examples *.json *.jsonl *.csv
+recursive-include tests *.py
+recursive-include .github *.yml

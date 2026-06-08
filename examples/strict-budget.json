@@ -1,0 +1,18 @@
+{
+  "prefix_tokens": 18,
+  "ttl_seconds": 60,
+  "prices": {
+    "default": {
+      "input_per_mtok": 3.0,
+      "output_per_mtok": 15.0,
+      "cached_input_per_mtok": 0.3
+    }
+  },
+  "budgets": {
+    "max_actual_usd": 0.000001,
+    "min_cache_hit_rate": 0.90,
+    "max_duplicate_rate": 0.01,
+    "max_stale_rate": 0.01,
+    "max_p95_latency_ms": 300
+  }
+}

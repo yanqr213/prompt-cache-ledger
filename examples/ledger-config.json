@@ -1,0 +1,30 @@
+{
+  "prefix_tokens": 18,
+  "ttl_seconds": 3600,
+  "pollution_token_threshold": 180,
+  "pollution_unique_prefix_threshold": 10,
+  "prices": {
+    "default": {
+      "input_per_mtok": 3.0,
+      "output_per_mtok": 15.0,
+      "cached_input_per_mtok": 0.3
+    },
+    "example-fast": {
+      "input_per_mtok": 0.5,
+      "output_per_mtok": 1.5,
+      "cached_input_per_mtok": 0.05
+    },
+    "example-pro": {
+      "input_per_mtok": 3.0,
+      "output_per_mtok": 12.0,
+      "cached_input_per_mtok": 0.3
+    }
+  },
+  "budgets": {
+    "max_actual_usd": 0.01,
+    "min_cache_hit_rate": 0.35,
+    "max_duplicate_rate": 0.35,
+    "max_stale_rate": 0.20,
+    "max_p95_latency_ms": 2000
+  }
+}
